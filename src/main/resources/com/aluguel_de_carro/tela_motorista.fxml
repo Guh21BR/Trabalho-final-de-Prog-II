@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="507.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.aluguel_de_carro.Tela_Motorista">
+   <children>
+      <Label layoutX="105.0" layoutY="127.0" text="Nome">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="101.0" layoutY="200.0" text="Código">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="108.0" layoutY="268.0" text="CNH">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="108.0" layoutY="333.0" text="Setor">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="177.0" layoutY="26.0" text="Cadastro de Motorista">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Label>
+      <Button layoutX="318.0" layoutY="413.0" mnemonicParsing="false" onAction="#cadastrar" text="Cadastrar" />
+      <Button layoutX="169.0" layoutY="413.0" mnemonicParsing="false" onAction="#limpar" text="Apagar" />
+      <TextField fx:id="nome" layoutX="169.0" layoutY="127.0" prefHeight="25.0" prefWidth="207.0" />
+      <TextField fx:id="codigo" layoutX="169.0" layoutY="200.0" prefHeight="25.0" prefWidth="207.0" />
+      <TextField fx:id="cnh" layoutX="169.0" layoutY="264.0" prefHeight="25.0" prefWidth="207.0" />
+      <TextField fx:id="setor" layoutX="169.0" layoutY="333.0" prefHeight="25.0" prefWidth="207.0" />
+      <Button layoutX="14.0" layoutY="14.0" mnemonicParsing="false" onAction="#voltar" text="&lt;-" />
+   </children>
+</AnchorPane>
